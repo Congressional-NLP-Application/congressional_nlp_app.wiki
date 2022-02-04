@@ -1,5 +1,7 @@
 # Code Documentation
 
+* [Hugging Face Models](https://huggingface.co/models)
+* [TensorFlow NLP Documentation](https://www.tensorflow.org/text)
 * [Tweepy Docs](https://docs.tweepy.org/en/stable/)
 
 # Learning Documentation
