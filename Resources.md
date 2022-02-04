@@ -6,6 +6,8 @@
 
 # Learning Documentation
 
-* [BloomTech U3 Repo](https://github.com/bloominstituteoftechnology/DS-Unit-3-Sprint-1-Software-Engineering/tree/main/module1-python-modules-packages-and-environments)
+* [BloomTech U3S1 Repo](https://github.com/bloominstituteoftechnology/DS-Unit-3-Sprint-1-Software-Engineering)
+* [BloomTech U3S2 Repo](https://github.com/bloominstituteoftechnology/DS-Unit-3-Sprint-2-SQL-and-Databases)
+* [BloomTech U3S3 Repo](https://github.com/bloominstituteoftechnology/DS-Unit-3-Sprint-3-Productization-and-Cloud)
 
 # Data Sources
