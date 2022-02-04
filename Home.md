@@ -7,7 +7,10 @@ The project will start with Twitter, due to its direct to public communication s
 Necessary visualizations will also be determined at this stage.
 
 ## Stage 2
+In stage 2 we will need to apply the NLP modeling to all Congressional members.
+
+## Stage 3
 Depending on stage 1 outcomes, stage 2 could expand to include 1 of the following communications avenues: congressional members' government websites, personal websites, congressional documents, published video interviews, etc.
 
-## Stage 3 & Beyond
+## Stage 4 & Beyond
 Due to the vast and fluid nature of this project, it will be run with an Agile methodology. Stay tuned for project updates!
