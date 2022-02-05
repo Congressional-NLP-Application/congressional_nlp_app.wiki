@@ -12,6 +12,7 @@
 * [BloomTech U3S2 Repo](https://github.com/bloominstituteoftechnology/DS-Unit-3-Sprint-2-SQL-and-Databases)
 * [BloomTech U3S3 Repo](https://github.com/bloominstituteoftechnology/DS-Unit-3-Sprint-3-Productization-and-Cloud)
 * [TWDS: Tweepy Setup Article](https://towardsdatascience.com/tweepy-for-beginners-24baf21f2c25)
+* [Medium: App Setup](https://medium.com/black-tech-diva/hide-your-api-keys-7635e181a06c)
 
 # Data Sources
 
