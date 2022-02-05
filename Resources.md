@@ -3,6 +3,8 @@
 * [Hugging Face Models](https://huggingface.co/models)
 * [TensorFlow NLP Documentation](https://www.tensorflow.org/text)
 * [Tweepy Docs](https://docs.tweepy.org/en/stable/)
+* [TWDS: Tweepy Setup Article](https://towardsdatascience.com/tweepy-for-beginners-24baf21f2c25)
+
 
 # Learning Documentation
 
