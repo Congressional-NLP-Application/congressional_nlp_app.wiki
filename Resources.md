@@ -1,11 +1,11 @@
 # Code Documentation
 
+* [Gradio](https://gradio.app/)
 * [Hugging Face Models](https://huggingface.co/models)
+* [Streamlit](https://streamlit.io/)
 * [TensorFlow NLP Documentation](https://www.tensorflow.org/text)
 * [Tweepy Docs](https://docs.tweepy.org/en/stable/)
 * [Twitter Developer Docs](https://developer.twitter.com/en/docs/twitter-api)
-* [Streamlit](https://streamlit.io/)
-* [Gradio](https://gradio.app/)
 
 
 # Learning Documentation
